@@ -26,4 +26,5 @@ b. Calculate the GBCE All Share Index using the geometric mean of prices for all
 
 7. com.app.stockmarket.domain.TradeTransaction: Class to encapsulate Trade Transaction Record
 
+[Class Illustration](https://drive.google.com/file/d/0BwuG_5pxYjcVdmRCX3J0MkpVb1k/view?usp=sharing)
 
