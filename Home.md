@@ -1,4 +1,4 @@
-# Welcome to the SuperSimpleStockMarket wiki!
+# SuperSimpleStockMarket Project
 
 ## Overview
 This Project contains source code and classes for Super Simple Stock Market which does the below:
